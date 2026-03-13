@@ -22,7 +22,7 @@
   
 - ## Gameplay Showcase
 
-[https://youtu.be/VIDEO_LINK](https://youtu.be/LDtosIGaSXo)
+https://youtu.be/LDtosIGaSXo
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
