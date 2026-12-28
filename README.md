@@ -1,39 +1,42 @@
-![MasterHead](https://github.com/TahaArslan67/img/blob/main/1_xnvIXeS5SidMSdc2bq-ANQ.gif)
-<div align="center">
- <a href="https://github.com/TahaArslan67">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=500&center=true&vCenter=true&width=435&lines=%e2%9c%a8+Taha+Arslan+%e2%9c%a8;%f0%9f%93%9a+Software+Developer+%f0%9f%92%bb;Welcome+To+My+Profile+%f0%9f%91%80" alt="Typing SVG" />
- </a>
-</div>
+# Taha Arslan
 
- </a>
-</div>
+**Full-Stack, Mobile & AI Automation Developer**
 
+I build production-ready web platforms, cross-platform mobile apps, and AI automation systems end-to-end — for startups, businesses, and digital agencies.
 
-<h1 align="center">Hi 👋, I'm Taha Arslan</h1>
-<h3 align="center">A passionate game developer from Turkey</h3>
+- **Web & Commercial Products:** Developer of [arisedijital.com](https://www.arisedijital.com/), an active commercial agency management & CRM platform, alongside full-stack web apps built with React, Next.js, Node.js, TypeScript, and MongoDB.
+- **Mobile Development:** **13 mobile applications** published on Google Play under **T&M Labs** (Flutter / React Native).
+- **AI & Automation:** Document-based RAG pipelines, customer support bots, and workflow automation tools (Python).
+- **Simulation & Game Development:** 3+ years of Unreal Engine 5 experience, including a rocket flight simulation for the **TITAN Rocket** team in the Teknofest High Altitude Rocket Competition (passed the ÖTR / Preliminary Design Report stage).
+- **Education:** Computer Engineering at Ankara Medipol University.
 
-- 📚 I'm studying **Computer engineering**
+---
 
-- 🔭 I’m currently working on **Ai,Back-end, Unreal Engine**
+## Selected Projects
 
-- 💬 Ask me about **Java, Front-end, Unreal Engine**
+| Project | Area | Stack | Link |
+| --- | --- | --- | --- |
+| **Arise Dijital** | Agency Management & CRM Platform | Full-Stack Web | [arisedijital.com](https://www.arisedijital.com/) |
+| **QR Menu** | Interactive Hospitality Web App | JavaScript, Web UI | [Live](https://qrmenu-nu-ten.vercel.app) · [Repo](https://github.com/TahaArslan67/qrmenu) |
+| **Coaching Platform** | Conversion-Focused Brand Website | React, JavaScript | [Repo](https://github.com/TahaArslan67/erenbasoglucoaching) |
+| **TR Customer Support Bot** | AI Automation & Support | Python, LLM | [Repo](https://github.com/TahaArslan67/TrMusteriHizmetleriBotu) |
+| **TR RAG System** | Document Q&A / RAG Pipeline | Python, AI | [Repo](https://github.com/TahaArslan67/TrRagSystem) |
+| **Contract Analysis Tool** | AI Document Analysis Web Tool | Web, AI | [Repo](https://github.com/TahaArslan67/SozlesmeAnalizAraci) |
 
-- 📫 How to reach me **arslantaha67@gmail.com**
-  
-- ## Gameplay Showcase
+---
 
-https://youtu.be/LDtosIGaSXo
+## Tech Stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
- <a href="https://linkedin.com/in/taha arslan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="taha arslan" height="30" width="40" /></a>
-<a href="https://instagram.com/taharsln_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="taharsln_" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/tahaarslan67" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="tahaarslan67" height="30" width="40" /></a>
-</p>
+- **Frontend & Web:** TypeScript, JavaScript, React, Next.js, HTML, CSS
+- **Backend & Data:** Node.js, Python, MongoDB, REST APIs, Webhooks
+- **Mobile:** Flutter, React Native (Expo)
+- **AI & Automation:** RAG Pipelines, LLM Workflows, Customer Assistants
+- **3D & Simulation:** Unreal Engine 5, Blueprints, C++
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a><a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>  </p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tahaarslan67&show_icons=true&locale=en" alt="tahaarslan67" /></p>
+## Links & Contact
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tahaarslan67&" alt="tahaarslan67" /></p>
+- **Portfolio:** [taha-arslan-partner.vercel.app](https://taha-arslan-partner.vercel.app)
+- **LinkedIn:** [linkedin.com/in/-taha-arslan-](https://www.linkedin.com/in/-taha-arslan-/)
+- **Email:** [arslantaha67@gmail.com](mailto:arslantaha67@gmail.com)
