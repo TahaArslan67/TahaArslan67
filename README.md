@@ -17,7 +17,6 @@ I build production-ready web platforms, cross-platform mobile apps, and AI autom
 | Project | Area | Stack | Link |
 | --- | --- | --- | --- |
 | **Arise Dijital** | Agency Management & CRM Platform | Full-Stack Web | [arisedijital.com](https://www.arisedijital.com/) |
-| **QR Menu** | Interactive Hospitality Web App | JavaScript, Web UI | [Live](https://qrmenu-nu-ten.vercel.app) · [Repo](https://github.com/TahaArslan67/qrmenu) |
 | **Coaching Platform** | Conversion-Focused Brand Website | React, JavaScript | [Repo](https://github.com/TahaArslan67/erenbasoglucoaching) |
 | **TR Customer Support Bot** | AI Automation & Support | Python, LLM | [Repo](https://github.com/TahaArslan67/TrMusteriHizmetleriBotu) |
 | **TR RAG System** | Document Q&A / RAG Pipeline | Python, AI | [Repo](https://github.com/TahaArslan67/TrRagSystem) |
